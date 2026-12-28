@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NymRec — 144 fps Screen Recorder for Android, Open Source</title>
+<meta name="description" content="NymRec is a free, open-source Android screen recorder: up to 144 fps through Shizuku, root or ADB, internal audio, H.264/HEVC/AV1 and a floating bubble.">
+<meta name="author" content="ThePrime30">
+<meta name="theme-color" content="#0a0a0c">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://theprime30.github.io/NymRec/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NymRec">
+<meta property="og:title" content="NymRec — high-refresh-rate screen recorder for Android">
+<meta property="og:description" content="NymRec is a free, open-source Android screen recorder: up to 144 fps through Shizuku, root or ADB, internal audio, H.264/HEVC/AV1 and a floating bubble.">
+<meta property="og:url" content="https://theprime30.github.io/NymRec/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:title" content="NymRec — high-refresh-rate screen recorder for Android">
+<meta name="twitter:description" content="NymRec is a free, open-source Android screen recorder: up to 144 fps through Shizuku, root or ADB, internal audio, H.264/HEVC/AV1 and a floating bubble.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NymRec", "description": "NymRec is a free, open-source Android screen recorder: up to 144 fps through Shizuku, root or ADB, internal audio, H.264/HEVC/AV1 and a floating bubble.", "url": "https://theprime30.github.io/NymRec/", "inLanguage": "en", "operatingSystem": "Android 8.0 (API 26) or later", "applicationCategory": "MultimediaApplication", "softwareVersion": "1.2", "datePublished": "2026-12-28", "downloadUrl": "https://github.com/ThePrime30/NymRec/releases/latest", "installUrl": "https://github.com/ThePrime30/NymRec/releases/latest", "license": "https://www.gnu.org/licenses/gpl-3.0.html", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "ThePrime30", "url": "https://github.com/ThePrime30", "sameAs": ["https://github.com/ThePrime30", "https://www.instagram.com/_vexo69/"]}, "sameAs": ["https://github.com/ThePrime30/NymRec"], "featureList": ["30 / 60 / 90 / 120 / 144 fps or a custom rate (Standard mode up to 60)", "Resolution: native, 1440p, 1080p, 720p or a custom short side", "Bitrate presets and custom Mbps", "H.264, HEVC and AV1 (hardware AV1 only)", "Orientation: auto, portrait, landscape", "Audio: none, internal, microphone, or both mixed", "Show touches, force high refresh rate while recording", "Start, stop, pause and resume", "Floating draggable bubble with timer, pause and stop", "Notification actions", "Quick Settings tile and launcher shortcut for one-tap recording", "Countdown: off, 3, 5 or 10 seconds", "Optional stop when the screen turns off", "Supported display refresh rates", "Encoder name (hardware or software), declared max fps, vendor-measured fps and max bitrate", "Warnings when the chosen fps is above the panel or encoder limit", "Thumbnails, duration, size, resolution, target and measured average fps", "Play, share, rename and delete (with the system consent dialog for files NymRec no longer owns)", "Default capture mode and file-name template ({yyyy} {MM} {dd} {HH} {mm} {ss} {res} {fps} {mode} {codec})", "Storage information", "Light, dark or system theme, Material You colours or an accent colour, AMOLED black, glass intensity", "Built-in update checker with signature-verified installs"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need root?", "acceptedAnswer": {"@type": "Answer", "text": "No. Use Shizuku or the one-time ADB command for high frame rates, or Standard mode with no setup at up to 60 fps."}}, {"@type": "Question", "name": "Why can't I get 144 fps?", "acceptedAnswer": {"@type": "Answer", "text": "The real frame rate depends on your display's refresh rate and the encoder. Frames beyond the panel's rate are duplicates; the device card shows your limits."}}, {"@type": "Question", "name": "Why are some apps black in the recording?", "acceptedAnswer": {"@type": "Answer", "text": "Apps can mark windows as secure (FLAG_SECURE). Under shell they are black on Android 12+; root mode can capture them."}}, {"@type": "Question", "name": "Why is there no internal audio?", "acceptedAnswer": {"@type": "Answer", "text": "In privileged modes internal audio needs Android 11+; on some Android 11 ROMs the needed workarounds fail and recording continues without audio (a warning is shown). In Standard mode apps can opt out of capture."}}, {"@type": "Question", "name": "ADB mode stopped working after an update or reboot.", "acceptedAnswer": {"@type": "Answer", "text": "The ADB server stops on reboot and when NymRec is updated. Run the command again."}}, {"@type": "Question", "name": "Where are my recordings?", "acceptedAnswer": {"@type": "Answer", "text": "In Movies/NymRec, visible in your gallery."}}, {"@type": "Question", "name": "Is NymRec on the Play Store?", "acceptedAnswer": {"@type": "Answer", "text": "No. Official builds are on GitHub Releases."}}]}</script>
+<style>:root{--bg:#0a0a0c;--bg2:#121215;--card:#16161a;--line:#26252a;--tx:#f3f0ea;--mut:#a6a39c;--gold:#d9c7a2;--gold2:#b9a479}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}a:hover{color:#fff}code{font:14px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:rgba(255,255,255,.06);border-radius:6px;padding:1px 5px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:5;background:rgba(10,10,12,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--tx);text-decoration:none;font-weight:700}
+.brand img{border-radius:9px}
+nav.links{margin-left:auto;display:flex;gap:16px;align-items:center;font-size:15px}
+nav.links a{color:var(--mut);text-decoration:none;display:inline-flex;align-items:center;gap:6px}nav.links a:hover{color:var(--tx)}
+nav.links svg,.social svg{width:18px;height:18px;fill:currentColor}
+nav.links a.ig{color:var(--gold)}
+@media(max-width:860px){nav.links a.opt{display:none}}
+@media(max-width:700px){nav.links a:not(.ig) .lbl{display:none}}
+.hero{position:relative;overflow:hidden;padding:80px 0 64px;text-align:center}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto;height:620px;background:radial-gradient(closest-side,rgba(217,199,162,.16),transparent);pointer-events:none}
+.hero img.logo{border-radius:34px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+h1{font-size:clamp(32px,5.6vw,56px);line-height:1.08;margin:28px 0 14px;letter-spacing:-.5px}
+h1 .g{background:linear-gradient(90deg,#f3f0ea,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--mut);max-width:700px;margin:0 auto 30px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;border-radius:14px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.pri{background:linear-gradient(180deg,#e6d6b3,var(--gold2));color:#141210}.btn.pri:hover{color:#000}
+.btn.sec{border:1px solid var(--line);color:var(--tx);background:var(--bg2)}.btn.sec:hover{border-color:var(--gold2)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.note{font-size:14px;color:var(--mut);margin-top:16px}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,34px);margin:0 0 10px;letter-spacing:-.3px}
+h3{font-size:19px;margin:26px 0 8px}
+.sub,.prose p{color:var(--mut);max-width:780px}.sub{margin:0 0 28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:20px;padding:20px 22px}
+.card h3{margin:0 0 8px;color:var(--gold);font-size:17px}
+ul.ticks{list-style:none;padding:0;margin:0}ul.ticks li{padding:6px 0 6px 26px;position:relative;color:var(--mut)}
+ul.ticks li:before{content:"";position:absolute;left:4px;top:13px;width:11px;height:6px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+ul.ticks strong,.prose strong{color:var(--tx)}
+.how{display:grid;gap:16px}.how .card ul.ticks li{font-size:15px}
+.tbl{overflow-x:auto;margin:8px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}th{color:var(--tx)}td{color:var(--mut)}
+pre{background:#0f0f12;border:1px solid var(--line);border-radius:14px;padding:14px 16px;overflow-x:auto}pre code{background:none;padding:0;color:#e9e4d8}
+ol.steps{color:var(--mut);padding-left:22px}ol.steps li{padding:4px 0}
+details{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:4px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;padding:14px 0;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--gold)}details[open] summary:after{content:"\2013"}
+details p{color:var(--mut);margin:0 0 16px}
+.split{display:grid;gap:32px;grid-template-columns:1fr 1fr;align-items:center}@media(max-width:820px){.split{grid-template-columns:1fr}}
+.split img{width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
+.apps .card{display:flex;flex-direction:column}.apps .card p{flex:1;color:var(--mut);margin:0}.apps .card a{margin-top:14px;font-weight:600;text-decoration:none}
+.social{display:flex;gap:12px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer .social a{color:var(--mut);text-decoration:none;display:inline-flex;gap:6px;align-items:center}footer .social a:hover{color:var(--tx)}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./" aria-label="NymRec home">NymRec</a>
+<nav class="links" aria-label="Main">
+<a class="opt" href="#features">Features</a><a class="opt" href="#how">How it works</a><a class="opt" href="#faq">FAQ</a>
+<a href="https://github.com/ThePrime30/NymRec" rel="noopener" aria-label="NymRec on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg><span class="lbl">GitHub</span></a><a class="ig" href="https://www.instagram.com/_vexo69/" rel="noopener me" aria-label="Instagram @_vexo69"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2.2c-2.7 0-3 0-4 .1C4.6 2.4 2.5 4.5 2.3 8c-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.5 2.3 5.6 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.4-.2 5.6-2.3 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2.3-5.6-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 4s0 2.9-.1 4c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-4s0-2.9.1-4C4.2 5.5 5.4 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg><span class="lbl">@_vexo69</span></a>
+</nav></div></header>
+<main>
+<section class="hero" style="border-top:0"><div class="wrap">
+
+<h1>NymRec — <span class="g">high-refresh-rate screen recorder for Android</span></h1>
+<p class="lead">NymRec is a screen recorder for Android 8.0 and newer that records at 30, 60, 90, 120 or 144 fps, or a custom rate, up to what your display and encoder can do.</p>
+<div class="cta">
+<a class="btn pri" href="https://github.com/ThePrime30/NymRec/releases/latest" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>Download APK</a>
+<a class="btn sec" href="https://github.com/ThePrime30/NymRec" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg>View on GitHub</a>
+</div>
+<p class="note">Free · No ads · No data collection · GPL-3.0 · Android 8.0 (API 26) or newer · Installs from GitHub Releases</p>
+</div></section>
+
+<section id="overview" aria-labelledby="overview-h"><div class="wrap prose">
+<h2 id="overview-h">Overview</h2>
+<p>NymRec is a screen recorder for Android 8.0 and newer that records at <strong>30, 60, 90, 120 or 144 fps, or a custom rate</strong>, up to what your display and encoder can do.</p><p>Android's normal screen-capture API is limited, so NymRec runs a scrcpy-style capture server with <strong>shell or root</strong> identity, started through Shizuku, root or a one-time ADB command. Without any of those, a standard mode records through Android's MediaProjection at up to 60 fps.</p><p>It has a frosted-glass Material 3 interface, saves MP4 files to <code>Movies/NymRec</code> where every gallery app sees them, and is free and open source under GPL-3.0.</p>
+</div></section>
+
+<section id="features" aria-labelledby="features-h"><div class="wrap">
+<h2 id="features-h">Features</h2>
+<p class="sub">Everything NymRec does, grouped by category.</p>
+<div class="grid"><article class="card"><h3>Recording</h3><ul class="ticks"><li>30 / 60 / 90 / 120 / 144 fps or a custom rate (Standard mode up to 60)</li><li>Resolution: native, 1440p, 1080p, 720p or a custom short side</li><li>Bitrate presets and custom Mbps</li><li>H.264, HEVC and AV1 (hardware AV1 only)</li><li>Orientation: auto, portrait, landscape</li><li>Audio: none, internal, microphone, or both mixed</li><li>Show touches, force high refresh rate while recording</li></ul></article><article class="card"><h3>Controls</h3><ul class="ticks"><li>Start, stop, pause and resume</li><li>Floating draggable bubble with timer, pause and stop</li><li>Notification actions</li><li>Quick Settings tile and launcher shortcut for one-tap recording</li><li>Countdown: off, 3, 5 or 10 seconds</li><li>Optional stop when the screen turns off</li></ul></article><article class="card"><h3>Device capability card</h3><ul class="ticks"><li>Supported display refresh rates</li><li>Encoder name (hardware or software), declared max fps, vendor-measured fps and max bitrate</li><li>Warnings when the chosen fps is above the panel or encoder limit</li></ul></article><article class="card"><h3>Library</h3><ul class="ticks"><li>Thumbnails, duration, size, resolution, target and measured average fps</li><li>Play, share, rename and delete (with the system consent dialog for files NymRec no longer owns)</li></ul></article><article class="card"><h3>Settings and look</h3><ul class="ticks"><li>Default capture mode and file-name template (<code>{yyyy} {MM} {dd} {HH} {mm} {ss} {res} {fps} {mode} {codec}</code>)</li><li>Storage information</li><li>Light, dark or system theme, Material You colours or an accent colour, AMOLED black, glass intensity</li><li>Built-in update checker with signature-verified installs</li></ul></article></div>
+</div></section>
+
+<section id="how" aria-labelledby="how-h"><div class="wrap">
+<h2 id="how-h">How it works</h2>
+<p class="sub">What happens under the hood, as implemented in the open-source code.</p>
+<div class="how"><article class="card"><h3>Capture modes</h3><div class="tbl"><table><thead><tr><th scope="col">Mode</th><th scope="col">Runs as</th><th scope="col">How it starts</th><th scope="col">Max fps</th></tr></thead><tbody><tr><td><strong>Shizuku</strong></td><td>shell or root (Shizuku)</td><td>Shizuku starts NymRec's capture service in its own process</td><td>display / encoder limit</td></tr><tr><td><strong>Root</strong></td><td>root</td><td>NymRec runs <code>su -c</code> and starts the server with <code>app_process</code></td><td>display / encoder limit</td></tr><tr><td><strong>ADB</strong></td><td>shell</td><td>you start the server once with <code>adb shell</code> (USB or wireless debugging)</td><td>display / encoder limit</td></tr><tr><td><strong>Standard</strong></td><td>the app</td><td>MediaProjection consent dialog</td><td>60</td></tr></tbody></table></div></article><article class="card"><h3>Shizuku mode</h3><ul class="ticks"><li>Install and start Shizuku (on Android 11+ through Wireless debugging › Pair, or "Start (root)" on rooted phones), choose Shizuku in NymRec and grant permission.</li><li>NymRec binds a Shizuku <em>UserService</em>: Shizuku starts NymRec's capture code in a separate process (<code>…:capture</code>) with shell (or root) identity, and the app controls it over Binder.</li><li>Shizuku started through wireless debugging stops when the phone reboots; start it again after each reboot.</li></ul></article><article class="card"><h3>Root mode</h3><ul class="ticks"><li>Needs Magisk, KernelSU or APatch with <code>su</code>. NymRec runs <code>su -c</code> to start the capture server with <code>app_process</code> under the name <code>nymrec_server</code>; it logs to <code>/data/local/tmp/nymrec.log</code> and can be stopped from Settings.</li><li>As root, the capture can include secure (FLAG_SECURE) windows on Android 12+; shell cannot.</li></ul></article><article class="card"><h3>ADB mode</h3><ul class="ticks"><li>No root and no Shizuku: turn on USB debugging (or wireless debugging on Android 11+) and run the command shown in the app's ADB guide once:</li></ul><pre><code>adb shell &#x27;CLASSPATH=$(pm path com.nymrec.recorder | cut -d: -f2) nohup app_process /system/bin --nice-name=nymrec_server com.nymrec.recorder.server.Server &gt; /data/local/tmp/nymrec.log 2&gt;&amp;1 &amp;&#x27;</code></pre><ul class="ticks"><li>The server keeps running after you unplug, until the phone reboots or NymRec is updated.</li><li>Because SELinux on many phones blocks sockets between apps and the shell, the server hands its Binder to NymRec through the app's content provider. It re-sends it when the NymRec process restarts, accepts calls only from NymRec (plus shell and root), and receives the output file descriptor over Binder, so it never needs storage access.</li></ul></article><article class="card"><h3>Standard mode (MediaProjection)</h3><ul class="ticks"><li>No privileges: Android shows its screen-capture consent dialog, NymRec records a MediaProjection virtual display in its own process, and internal audio uses AudioPlaybackCapture (Android 10+; apps can opt out). Capped at 60 fps.</li></ul></article><article class="card"><h3>How a privileged recording works</h3><ul class="ticks"><li><strong>Display:</strong> on Android 14+ the hidden <code>DisplayManager.createVirtualDisplay(…, displayIdToMirror, surface)</code>; on older versions (or as a fallback) <code>SurfaceControl.createDisplay</code> with display surface, projection and layer stack set in one transaction. The projection is re-applied when the phone rotates. Hidden-API limits are lifted with HiddenApiBypass.</li><li><strong>Encoder:</strong> a hardware H.264, HEVC or AV1 encoder (AV1 only when the phone has a hardware AV1 encoder). Frame rate and operating rate are set to your fps, with realtime priority, max-fps-to-encoder (Android 10+) and repeat-previous-frame so still screens keep their cadence. If the encoder rejects these hints NymRec retries without them; the size is aligned to 16 and reduced until the encoder accepts it; the bitrate is clamped to the codec's range.</li><li><strong>High refresh:</strong> while recording, the display's peak and minimum refresh rate are set to the matching mode (and Show touches if enabled); both are restored afterwards.</li><li><strong>Audio:</strong> AAC-LC, 48 kHz stereo. Android 13+: an AudioPolicy loop-back of app playback, so sound keeps playing. Android 11–12: remote submix through shell's capture permission (the speaker may go quiet). Microphone through <code>AudioSource.MIC</code>. <strong>Both</strong> mixes the two sources sample by sample on the recording clock, so gaps become silence and audio stays in sync.</li><li><strong>Pause / resume:</strong> the encoder input is suspended, paused time is cut from the timeline and recording resumes on a fresh key frame.</li><li><strong>Output:</strong> MP4 via MediaMuxer, saved through MediaStore to <code>Movies/NymRec</code>.</li></ul></article></div>
+</div></section>
+
+<section id="requirements" aria-labelledby="req-h"><div class="wrap">
+<h2 id="req-h">Requirements and permissions</h2>
+<p class="sub">Android 8.0 (API 26) or newer. Each permission and why NymRec asks for it:</p>
+<div class="tbl"><table><thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead><tbody><tr><td><strong>Record audio</strong></td><td>Record the microphone when you choose Mic or Both.</td></tr><tr><td><strong>Display over other apps</strong></td><td>The floating control bubble and the countdown.</td></tr><tr><td><strong>Notifications</strong></td><td>The recording notification with its controls.</td></tr><tr><td><strong>Foreground service (media projection, microphone, special use)</strong></td><td>Keep the recording running; "special use" covers controlling the privileged capture process on Android 14+.</td></tr><tr><td><strong>Read videos / storage (Android 12 and older), write storage (Android 9 and older)</strong></td><td>Show and manage your recordings in the library and save them.</td></tr><tr><td><strong>Internet, network state</strong></td><td>Only for the update check and the update download. Recordings never leave the phone.</td></tr><tr><td><strong>Request install packages</strong></td><td>Install a NymRec update after you tap Update now and confirm.</td></tr><tr><td><strong>Shizuku permission (in the Shizuku app)</strong></td><td>Only in Shizuku mode, to start the capture service.</td></tr></tbody></table></div>
+</div></section>
+
+<section id="install" aria-labelledby="install-h"><div class="wrap">
+<h2 id="install-h">Install and update</h2>
+<h3>Install</h3><ol class="steps"><li>Open the <a href="https://github.com/ThePrime30/NymRec/releases/latest" rel="noopener">latest release</a> on GitHub.</li><li>Under <strong>Assets</strong>, download <code>NymRec-v1.2.apk</code>.</li><li>Open the file on your phone. If Android asks, allow your browser or file manager to install apps.</li><li>Open NymRec. Later versions arrive through the built-in update checker.</li></ol>
+<h3>Updates</h3><ul class="ticks"><li>Once a day, when the app starts and a network is available, it makes one unauthenticated request to <code>api.github.com/repos/ThePrime30/NymRec/releases/latest</code>. You can turn this off in Settings (<strong>Auto-check for updates</strong>) and check by hand with <strong>Check for updates</strong>.</li><li>If the release is newer than the installed version, a dialog shows the version and the release notes with <strong>Update now</strong>, <strong>Later</strong> and <strong>Skip this version</strong>.</li><li><strong>Update now</strong> downloads the release's <code>.apk</code> with a progress bar. Before anything is installed, the app reads the downloaded file's signing certificate and compares it with its own. A file signed with any other key is deleted and refused.</li><li>The verified APK is handed to Android's package installer. If Android asks, allow <strong>Install unknown apps</strong> for the app; when you come back, the installation continues. Your data is kept.</li><li>Offline, or when GitHub limits requests, the automatic check stays silent and tries again on a later launch.</li></ul>
+</div></section>
+
+<section id="privacy" aria-labelledby="privacy-h"><div class="wrap prose">
+<h2 id="privacy-h">Privacy</h2>
+<p>NymRec has <strong>no analytics, no advertising SDK, no account and no server</strong>. Recordings are saved only on your phone and are never uploaded.</p><p>Its only network access is the update check:</p><ul class="ticks"><li><code>api.github.com</code> once a day when the app starts (can be turned off), and GitHub for the APK when you tap Update now.</li></ul>
+</div></section>
+
+<section id="faq" aria-labelledby="faq-h"><div class="wrap">
+<h2 id="faq-h">Frequently asked questions</h2>
+<details><summary>Do I need root?</summary><p>No. Use Shizuku or the one-time ADB command for high frame rates, or Standard mode with no setup at up to 60 fps.</p></details><details><summary>Why can't I get 144 fps?</summary><p>The real frame rate depends on your display's refresh rate and the encoder. Frames beyond the panel's rate are duplicates; the device card shows your limits.</p></details><details><summary>Why are some apps black in the recording?</summary><p>Apps can mark windows as secure (FLAG_SECURE). Under shell they are black on Android 12+; root mode can capture them.</p></details><details><summary>Why is there no internal audio?</summary><p>In privileged modes internal audio needs Android 11+; on some Android 11 ROMs the needed workarounds fail and recording continues without audio (a warning is shown). In Standard mode apps can opt out of capture.</p></details><details><summary>ADB mode stopped working after an update or reboot.</summary><p>The ADB server stops on reboot and when NymRec is updated. Run the command again.</p></details><details><summary>Where are my recordings?</summary><p>In <code>Movies/NymRec</code>, visible in your gallery.</p></details><details><summary>Is NymRec on the Play Store?</summary><p>No. Official builds are on GitHub Releases.</p></details>
+</div></section>
+
+<section id="build" aria-labelledby="build-h"><div class="wrap prose">
+<h2 id="build-h">Building from source</h2>
+<p>Requirements: JDK 17 and the Android SDK (platform 35). The Gradle wrapper downloads Gradle 8.11.1.</p><pre><code>git clone https://github.com/ThePrime30/NymRec.git
+cd NymRec
+./gradlew assembleDebug            # debug APK in app/build/outputs/apk/debug/
+./gradlew testDebugUnitTest        # JVM unit tests
+./gradlew lintRelease              # Android lint (NewApi is an error)
+./gradlew assembleRelease          # release APK (unsigned unless you add your own key)</code></pre><p><strong>Release signing keys are private and are not in this repository.</strong> An APK you build is signed with your own key (or the debug key), so it cannot update an official install: uninstall the official app first. To sign release builds with your own key, create <code>keystore.properties</code> in the project root (it is git-ignored):</p><pre><code>storeFile=/absolute/path/to/your-release.jks
+storePassword=...
+keyAlias=...
+keyPassword=...</code></pre><p>or set <code>SIGNING_STORE_FILE</code>, <code>SIGNING_STORE_PASSWORD</code>, <code>SIGNING_KEY_ALIAS</code> and <code>SIGNING_KEY_PASSWORD</code>. Without them, <code>assembleRelease</code> produces an unsigned APK.</p><p>On aarch64 Linux hosts, set <code>android.aapt2FromMavenOverride</code> to an arm64 <code>aapt2</code> in <code>~/.gradle/gradle.properties</code>. GitHub Actions (<code>.github/workflows/build.yml</code>) runs the unit tests and builds a debug APK on every push.</p>
+</div></section>
+
+<section id="apps" class="apps" aria-labelledby="apps-h"><div class="wrap">
+<h2 id="apps-h">More apps by ThePrime30</h2>
+<p class="sub">Also free and open source.</p>
+<div class="grid"><article class="card"><h3>NymBrows</h3><p>Fast, private Android browser: ad and tracker blocking, translator, HLS video downloads, PiP and a liquid-glass design.</p><a href="https://github.com/ThePrime30/NymBrows" rel="noopener">NymBrows on GitHub →</a></article><article class="card"><h3>eveAI</h3><p>AI chat with your own API keys: OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Groq, Mistral, xAI or a local server.</p><a href="https://github.com/ThePrime30/eveAI" rel="noopener">eveAI on GitHub →</a></article></div>
+</div></section>
+
+<section id="community" aria-labelledby="com-h"><div class="wrap">
+<h2 id="com-h">Feedback and contact</h2>
+<p class="sub">Questions, ideas or a bug report? Get in touch.</p>
+<div class="social"><a class="btn sec" href="https://www.instagram.com/_vexo69/" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2.2c-2.7 0-3 0-4 .1C4.6 2.4 2.5 4.5 2.3 8c-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.5 2.3 5.6 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.4-.2 5.6-2.3 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2.3-5.6-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 4s0 2.9-.1 4c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-4s0-2.9.1-4C4.2 5.5 5.4 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg>Instagram @_vexo69</a><a class="btn sec" href="https://github.com/ThePrime30/NymRec/issues" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg>GitHub Issues</a></div>
+</div></section>
+
+<section id="license" aria-labelledby="lic-h"><div class="wrap prose">
+<h2 id="lic-h">License</h2>
+<p>NymRec is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License v3.0 as published by the Free Software Foundation. See <a href="https://github.com/ThePrime30/NymRec/blob/main/LICENSE" rel="noopener">LICENSE</a>. Copyright © 2026 ThePrime30.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>NymRec is free software under the GNU GPL-3.0. © 2026 ThePrime30. Not affiliated with Google; Android is a trademark of Google LLC.</span>
+<nav class="social" aria-label="Links"><a href="https://github.com/ThePrime30/NymRec" rel="noopener" aria-label="NymRec on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg><span class="lbl">GitHub</span></a><a class="ig" href="https://www.instagram.com/_vexo69/" rel="noopener me" aria-label="Instagram @_vexo69"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2.2c-2.7 0-3 0-4 .1C4.6 2.4 2.5 4.5 2.3 8c-.1 1-.1 1.3-.1 4s0 3 .1 4c.2 3.5 2.3 5.6 5.7 5.7 1 .1 1.3.1 4 .1s3 0 4-.1c3.4-.2 5.6-2.3 5.7-5.7.1-1 .1-1.3.1-4s0-3-.1-4c-.2-3.4-2.3-5.6-5.7-5.7-1-.1-1.3-.1-4-.1zm0 1.8c2.6 0 2.9 0 4 .1 2.6.1 3.8 1.4 3.9 3.9.1 1 .1 1.3.1 4s0 2.9-.1 4c-.1 2.5-1.3 3.8-3.9 3.9-1 .1-1.4.1-4 .1s-2.9 0-4-.1c-2.6-.1-3.8-1.4-3.9-3.9-.1-1-.1-1.3-.1-4s0-2.9.1-4C4.2 5.5 5.4 4.2 8 4.1c1-.1 1.4-.1 4-.1z"/></svg><span class="lbl">@_vexo69</span></a></nav>
+</div></footer>
+</body>
+</html>
