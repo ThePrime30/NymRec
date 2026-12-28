@@ -2,7 +2,7 @@
 
 **NymRec: high-refresh-rate screen recorder for Android.**
 
-**Website:** https://theprime30.github.io/NymRec/ · [Download the latest APK](https://github.com/ThePrime30/NymRec/releases/latest) · Instagram [@_vexo69](https://www.instagram.com/_vexo69/) · X [@xos71](https://x.com/xos71) · Email xos71@hotmail.com
+**Website:** https://theprime30.github.io/NymRec/ · [Download the latest APK](https://github.com/ThePrime30/NymRec/releases/latest) · Feedback & support: [Telegram](https://t.me/NymBrows) · Instagram [@_vexo69](https://www.instagram.com/_vexo69/) · X [@xos71](https://x.com/xos71) · Email xos71@hotmail.com
 
 **Topics:** `android` `screen-recorder` `shizuku` `high-fps` `open-source` `kotlin` `jetpack-compose`
 
@@ -104,6 +104,7 @@ adb shell 'CLASSPATH=$(pm path com.nymrec.recorder | cut -d: -f2) nohup app_proc
 - Storage information
 - Light, dark or system theme, Material You colours or an accent colour, AMOLED black, glass intensity
 - Built-in update checker with signature-verified installs
+- Community & contact links (Telegram feedback & support, Instagram, X, email) in Settings
 
 ## Requirements and permissions
 
@@ -125,7 +126,7 @@ adb shell 'CLASSPATH=$(pm path com.nymrec.recorder | cut -d: -f2) nohup app_proc
 ## Install
 
 1. Open the [latest release](https://github.com/ThePrime30/NymRec/releases/latest) on GitHub.
-2. Under **Assets**, download `NymRec-v1.2.apk`.
+2. Under **Assets**, download `NymRec-v1.2.1.apk`.
 3. Open the file on your phone. If Android asks, allow your browser or file manager to install apps.
 4. Open NymRec. Later versions arrive through the built-in update checker.
 
@@ -208,6 +209,7 @@ GitHub Actions (`.github/workflows/build.yml`) runs the unit tests and builds a 
 
 ## Contact
 
+- Feedback & support: [Telegram](https://t.me/NymBrows)
 - Instagram: [@_vexo69](https://www.instagram.com/_vexo69/) for questions, feedback and bug reports
 - X: [@xos71](https://x.com/xos71)
 - Email: [xos71@hotmail.com](mailto:xos71@hotmail.com)

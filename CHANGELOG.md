@@ -2,6 +2,13 @@
 
 All notable changes to NymRec. Versions follow `MAJOR.MINOR.PATCH`; tags are `vX.Y.Z`.
 
+## [1.2.1] - 2026-12-28 (versionCode 4)
+### Added
+- Settings › Community & contact: links to Feedback & support on Telegram (t.me/NymBrows), Instagram @_vexo69,
+  X @xos71 and email (xos71@hotmail.com). Links open in the matching app or browser; email opens your mail app.
+  If no app can open a link, the address is copied to the clipboard and a short message explains why.
+- Telegram feedback & support link on the website and in the README.
+
 ## [1.2] - 2026-12-28 (versionCode 3)
 ### Added
 - Update checker: once a day on launch (only when online), NymRec asks GitHub for the latest release and offers

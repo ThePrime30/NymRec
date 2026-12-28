@@ -153,6 +153,7 @@ fun SettingsScreen(prefs: Prefs, status: StatusModel, pad: PaddingValues) {
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
+        item { CommunityCard() }
     }
 }
 
