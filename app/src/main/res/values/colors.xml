@@ -1,0 +1,5 @@
+<resources>
+    <color name="nr_bg_light">#FFF7F5FA</color>
+    <color name="nr_bg_dark">#FF0D0E1A</color>
+    <color name="nr_icon_bg">#FF120F24</color>
+</resources>

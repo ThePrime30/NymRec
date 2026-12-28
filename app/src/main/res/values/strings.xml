@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NymRec</string>
+    <string name="tile_label">Record screen</string>
+    <string name="shortcut_record">Start recording</string>
+</resources>
