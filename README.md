@@ -2,7 +2,7 @@
 
 **NymRec: high-refresh-rate screen recorder for Android.**
 
-**Website:** https://theprime30.github.io/NymRec/ · [Download the latest APK](https://github.com/ThePrime30/NymRec/releases/latest) · Instagram [@_vexo69](https://www.instagram.com/_vexo69/)
+**Website:** https://theprime30.github.io/NymRec/ · [Download the latest APK](https://github.com/ThePrime30/NymRec/releases/latest) · Instagram [@_vexo69](https://www.instagram.com/_vexo69/) · X [@xos71](https://x.com/xos71) · Email xos71@hotmail.com
 
 **Topics:** `android` `screen-recorder` `shizuku` `high-fps` `open-source` `kotlin` `jetpack-compose`
 
@@ -209,6 +209,8 @@ GitHub Actions (`.github/workflows/build.yml`) runs the unit tests and builds a 
 ## Contact
 
 - Instagram: [@_vexo69](https://www.instagram.com/_vexo69/) for questions, feedback and bug reports
+- X: [@xos71](https://x.com/xos71)
+- Email: [xos71@hotmail.com](mailto:xos71@hotmail.com)
 - Bug reports and feature requests: [GitHub Issues](https://github.com/ThePrime30/NymRec/issues)
 - Website (source in `docs/`): https://theprime30.github.io/NymRec/
 
