@@ -2,7 +2,7 @@
 
 **NymRec: high-refresh-rate screen recorder for Android.**
 
-**Website:** https://theprime30.github.io/NymRec/ · [Download the latest APK](https://github.com/ThePrime30/NymRec/releases/latest) · Feedback & support: [Telegram](https://t.me/NymBrows) · Instagram [@_vexo69](https://www.instagram.com/_vexo69/) · X [@xos71](https://x.com/xos71) · Email xos71@hotmail.com
+**Website:** https://llc71.github.io/NymRec/ · [Download the latest APK](https://github.com/llc71/NymRec/releases/latest) · Feedback & support: [Telegram](https://t.me/NymBrows) · Instagram [@_vexo69](https://www.instagram.com/_vexo69/) · X [@xos71](https://x.com/xos71) · Email xos71@hotmail.com
 
 **Topics:** `android` `screen-recorder` `shizuku` `high-fps` `open-source` `kotlin` `jetpack-compose`
 
@@ -125,14 +125,14 @@ adb shell 'CLASSPATH=$(pm path com.nymrec.recorder | cut -d: -f2) nohup app_proc
 
 ## Install
 
-1. Open the [latest release](https://github.com/ThePrime30/NymRec/releases/latest) on GitHub.
+1. Open the [latest release](https://github.com/llc71/NymRec/releases/latest) on GitHub.
 2. Under **Assets**, download `NymRec-v1.2.1.apk`.
 3. Open the file on your phone. If Android asks, allow your browser or file manager to install apps.
 4. Open NymRec. Later versions arrive through the built-in update checker.
 
 ## Updates
 
-- Once a day, when the app starts and a network is available, it makes one unauthenticated request to `api.github.com/repos/ThePrime30/NymRec/releases/latest`. You can turn this off in Settings (**Auto-check for updates**) and check by hand with **Check for updates**.
+- Once a day, when the app starts and a network is available, it makes one unauthenticated request to `api.github.com/repos/llc71/NymRec/releases/latest`. You can turn this off in Settings (**Auto-check for updates**) and check by hand with **Check for updates**.
 - If the release is newer than the installed version, a dialog shows the version and the release notes with **Update now**, **Later** and **Skip this version**.
 - **Update now** downloads the release's `.apk` with a progress bar. Before anything is installed, the app reads the downloaded file's signing certificate and compares it with its own. A file signed with any other key is deleted and refused.
 - The verified APK is handed to Android's package installer. If Android asks, allow **Install unknown apps** for the app; when you come back, the installation continues. Your data is kept.
@@ -182,7 +182,7 @@ No. Official builds are on GitHub Releases.
 Requirements: JDK 17 and the Android SDK (platform 35). The Gradle wrapper downloads Gradle 8.11.1.
 
 ```sh
-git clone https://github.com/ThePrime30/NymRec.git
+git clone https://github.com/llc71/NymRec.git
 cd NymRec
 ./gradlew assembleDebug            # debug APK in app/build/outputs/apk/debug/
 ./gradlew testDebugUnitTest        # JVM unit tests
@@ -213,9 +213,9 @@ GitHub Actions (`.github/workflows/build.yml`) runs the unit tests and builds a 
 - Instagram: [@_vexo69](https://www.instagram.com/_vexo69/) for questions, feedback and bug reports
 - X: [@xos71](https://x.com/xos71)
 - Email: [xos71@hotmail.com](mailto:xos71@hotmail.com)
-- Bug reports and feature requests: [GitHub Issues](https://github.com/ThePrime30/NymRec/issues)
-- Website (source in `docs/`): https://theprime30.github.io/NymRec/
+- Bug reports and feature requests: [GitHub Issues](https://github.com/llc71/NymRec/issues)
+- Website (source in `docs/`): https://llc71.github.io/NymRec/
 
 ## License
 
-NymRec is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License v3.0 as published by the Free Software Foundation. See [LICENSE](LICENSE). Copyright © 2026 ThePrime30.
+NymRec is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License v3.0 as published by the Free Software Foundation. See [LICENSE](LICENSE). Copyright © 2026 llc71.
